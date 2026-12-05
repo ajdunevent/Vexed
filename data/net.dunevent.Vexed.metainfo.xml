@@ -24,6 +24,9 @@
   </description>
   <launchable type="desktop-id">net.dunevent.Vexed.desktop</launchable>
   <url type="homepage">https://dev.dunevent.net/aj/Vexed</url>
+  <url type="bugtracker">https://dev.dunevent.net/aj/Vexed/issues</url>
+  <url type="vcs-browser">https://dev.dunevent.net/aj/Vexed</url>
+  <url type="donation">https://dunevent.net/donate</url>
   <content_rating type="oars-1.1"/>
   <requires>
     <display_length compare="ge">360</display_length>
@@ -34,6 +37,7 @@
     <control>touch</control>
   </supports>
   <releases>
+    <release version="0.1.1" date="2026-12-05"/>
     <release version="0.1.0" date="2026-12-02"/>
   </releases>
 </component>

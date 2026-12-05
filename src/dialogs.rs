@@ -496,7 +496,9 @@ pub fn about(win: &Rc<Window>) {
         .license_type(gtk::License::Gpl30)
         .comments("Clear the board by bringing matching blocks together. A port of the classic Palm OS puzzle game.")
         .website("https://dev.dunevent.net/aj/Vexed")
+        .issue_url("https://dev.dunevent.net/aj/Vexed/issues")
         .build();
+    about.add_link("Donate", "https://dunevent.net/donate");
     about.add_credit_section(Some("Original Vexed"), &["James McCombe"]);
     about.add_credit_section(
         Some("Vexed SourceForge Project"),
