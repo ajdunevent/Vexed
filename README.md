@@ -107,4 +107,4 @@ The SuperTuxKart block set uses character icons from SuperTuxKart. See [`data/bl
 
 The code is GPL-3.0-or-later. See [LICENSE](LICENSE). The level packs and original art come from Vexed 2.2, which is GPL-2.0-or-later, and are used here under GPL-3.0-or-later.
 
-The SuperTuxKart block set is a separate work under its own licences: six icons are GPL-2.0-only, Amanda is GPL, and Kiki is CC0 (see `data/blocksets/supertuxkart/`). It is installed as separate files under `share/vexed/blocksets/supertuxkart/` rather than built into the program, and the game offers the set only when those files are present. 
+The SuperTuxKart block set is a separate work under its own licences: six icons are GPL-2.0-only, Amanda is GPL, and Kiki is CC0 (see `data/blocksets/supertuxkart/`). It is installed as separate files under `share/vexed/blocksets/supertuxkart/` rather than built into the program, and the game offers the set only when those files are present.
