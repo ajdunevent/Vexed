@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.dunevent.Vexed</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later AND GPL-2.0-only AND CC0-1.0</project_license>
+  <name>Vexed</name>
+  <summary>Clear the board by bringing matching blocks together</summary>
+  <developer id="net.dunevent">
+    <name>Vexed Contributors</name>
+  </developer>
+  <description>
+    <p>
+      A port of Vexed, the award-winning puzzle game for Palm OS. Slide blocks left and
+      right, let gravity do its work, and bring matching blocks together until the board
+      is clear, in as few moves as you can.
+    </p>
+    <ul>
+      <li>Nearly 2,900 levels in 48 level packs from the original game</li>
+      <li>Golf-style scoring against each level's par</li>
+      <li>Undo, memorize and recall, replays, and step-by-step solutions</li>
+      <li>Import Vexed level packs in .ini or Palm .pdb format</li>
+      <li>A new block set plus the original Palm block sets</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">net.dunevent.Vexed.desktop</launchable>
+  <url type="homepage">https://dev.dunevent.net/aj/Vexed</url>
+  <content_rating type="oars-1.1"/>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <releases>
+    <release version="0.1.0" date="2026-12-02"/>
+  </releases>
+</component>

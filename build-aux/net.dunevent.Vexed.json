@@ -1,0 +1,55 @@
+{
+    "app-id": "net.dunevent.Vexed",
+    "runtime": "org.gnome.Platform",
+    "runtime-version": "51",
+    "sdk": "org.gnome.Sdk",
+    "sdk-extensions": [
+        "org.freedesktop.Sdk.Extension.rust-stable"
+    ],
+    "command": "vexed",
+    "finish-args": [
+        "--share=ipc",
+        "--socket=wayland",
+        "--socket=fallback-x11",
+        "--device=dri"
+    ],
+    "build-options": {
+        "append-path": "/usr/lib/sdk/rust-stable/bin"
+    },
+    "modules": [
+        {
+            "name": "vexed",
+            "buildsystem": "simple",
+            "build-options": {
+                "build-args": [
+                    "--share=network"
+                ],
+                "env": {
+                    "CARGO_HOME": "/run/build/vexed/cargo"
+                }
+            },
+            "build-commands": [
+                "cargo build --release --locked",
+                "install -Dm755 target/release/vexed /app/bin/vexed",
+                "install -Dm644 data/net.dunevent.Vexed.desktop /app/share/applications/net.dunevent.Vexed.desktop",
+                "install -Dm644 data/net.dunevent.Vexed.metainfo.xml /app/share/metainfo/net.dunevent.Vexed.metainfo.xml",
+                "install -Dm644 data/icons/hicolor/scalable/apps/net.dunevent.Vexed.svg /app/share/icons/hicolor/scalable/apps/net.dunevent.Vexed.svg",
+                "install -Dm644 data/icons/hicolor/symbolic/apps/net.dunevent.Vexed-symbolic.svg /app/share/icons/hicolor/symbolic/apps/net.dunevent.Vexed-symbolic.svg",
+                "install -Dm644 -t /app/share/vexed/blocksets/supertuxkart data/blocksets/supertuxkart/*.png data/blocksets/supertuxkart/CREDITS.md data/blocksets/supertuxkart/COPYING"
+            ],
+            "sources": [
+                {
+                    "type": "dir",
+                    "path": "..",
+                    "skip": [
+                        "target",
+                        ".flatpak",
+                        ".flatpak-builder",
+                        ".git",
+                        "dist"
+                    ]
+                }
+            ]
+        }
+    ]
+}

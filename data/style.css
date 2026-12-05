@@ -1,0 +1,21 @@
+.score-badge {
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: smaller;
+  font-weight: bold;
+  min-width: 20px;
+}
+
+.score-badge.under {
+  color: @success_color;
+  background-color: alpha(@success_bg_color, 0.18);
+}
+
+.score-badge.par {
+  background-color: alpha(currentColor, 0.1);
+}
+
+.score-badge.over {
+  color: @warning_color;
+  background-color: alpha(@warning_bg_color, 0.22);
+}

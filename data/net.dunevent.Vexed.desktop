@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Vexed
+Comment=Clear the board by bringing matching blocks together
+Exec=vexed
+Icon=net.dunevent.Vexed
+Terminal=false
+Type=Application
+Categories=Game;LogicGame;GTK;
+Keywords=puzzle;blocks;palm;match;
+StartupNotify=true
+DBusActivatable=false
+X-Purism-FormFactor=Workstation;Mobile;
