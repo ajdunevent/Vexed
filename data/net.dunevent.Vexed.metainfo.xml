@@ -23,6 +23,32 @@
     </ul>
   </description>
   <launchable type="desktop-id">net.dunevent.Vexed.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/game.png</image>
+      <caption>A level in progress</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/solution.png</image>
+      <caption>Stepping through a solution</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/packs.png</image>
+      <caption>Level packs with progress and scores</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/levels.png</image>
+      <caption>A pack’s levels with par badges</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/classic.png</image>
+      <caption>The original Palm block set</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/wide.png</image>
+      <caption>A level in a wide window</caption>
+    </screenshot>
+  </screenshots>
   <url type="homepage">https://dev.dunevent.net/aj/Vexed</url>
   <url type="bugtracker">https://dev.dunevent.net/aj/Vexed/issues</url>
   <url type="vcs-browser">https://dev.dunevent.net/aj/Vexed</url>
