@@ -1,8 +1,8 @@
 [package]
 name = "vexed"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
-authors = ["Vexed Contributors"]
+authors = ["Vexed contributors"]
 license = "GPL-3.0-or-later"
 description = "Port of the Palm OS puzzle game Vexed"
 

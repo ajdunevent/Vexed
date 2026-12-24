@@ -6,8 +6,9 @@
   <name>Vexed</name>
   <summary>Clear the board by bringing matching blocks together</summary>
   <developer id="net.dunevent">
-    <name>Vexed Contributors</name>
+    <name>Vexed contributors</name>
   </developer>
+  <update_contact>aj@dunevent.net</update_contact>
   <description>
     <p>
       A port of Vexed, the award-winning puzzle game for Palm OS. Slide blocks left and
@@ -25,28 +26,28 @@
   <launchable type="desktop-id">net.dunevent.Vexed.desktop</launchable>
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/game.png</image>
       <caption>A level in progress</caption>
+      <image>https://dev.dunevent.net/aj/Vexed/raw/branch/main/docs/screenshots/game.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/solution.png</image>
       <caption>Stepping through a solution</caption>
+      <image>https://dev.dunevent.net/aj/Vexed/raw/branch/main/docs/screenshots/solution.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/packs.png</image>
       <caption>Level packs with progress and scores</caption>
+      <image>https://dev.dunevent.net/aj/Vexed/raw/branch/main/docs/screenshots/packs.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/levels.png</image>
       <caption>A pack’s levels with par badges</caption>
+      <image>https://dev.dunevent.net/aj/Vexed/raw/branch/main/docs/screenshots/levels.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/classic.png</image>
       <caption>The original Palm block set</caption>
+      <image>https://dev.dunevent.net/aj/Vexed/raw/branch/main/docs/screenshots/classic.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/ajdunevent/Vexed/main/docs/screenshots/wide.png</image>
       <caption>A level in a wide window</caption>
+      <image>https://dev.dunevent.net/aj/Vexed/raw/branch/main/docs/screenshots/wide.png</image>
     </screenshot>
   </screenshots>
   <url type="homepage">https://dev.dunevent.net/aj/Vexed</url>
@@ -54,6 +55,10 @@
   <url type="vcs-browser">https://dev.dunevent.net/aj/Vexed</url>
   <url type="donation">https://dunevent.net/donate</url>
   <content_rating type="oars-1.1"/>
+  <branding>
+    <color type="primary" scheme_preference="light">#f6d5d6</color>
+    <color type="primary" scheme_preference="dark">#6c1b20</color>
+  </branding>
   <requires>
     <display_length compare="ge">360</display_length>
   </requires>
@@ -63,6 +68,17 @@
     <control>touch</control>
   </supports>
   <releases>
+    <release version="0.1.2" date="2026-12-24">
+      <description>
+        <p>Metainfo updates.</p>
+        <ul>
+          <li>An update contact</li>
+          <li>Brand colours</li>
+          <li>Screenshots hosted on Forgejo</li>
+          <li>The About dialog shows a copyright line</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.1" date="2026-12-05"/>
     <release version="0.1.0" date="2026-12-02"/>
   </releases>

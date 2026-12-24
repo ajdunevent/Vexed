@@ -492,11 +492,12 @@ pub fn about(win: &Rc<Window>) {
         .application_name("Vexed")
         .application_icon("net.dunevent.Vexed")
         .version(env!("CARGO_PKG_VERSION"))
-        .developer_name("Vexed Contributors")
+        .developer_name("Vexed contributors")
         .license_type(gtk::License::Gpl30)
         .comments("Clear the board by bringing matching blocks together. A port of the classic Palm OS puzzle game.")
         .website("https://dev.dunevent.net/aj/Vexed")
         .issue_url("https://dev.dunevent.net/aj/Vexed/issues")
+        .copyright("© 2026 Vexed contributors")
         .build();
     about.add_link("Donate", "https://dunevent.net/donate");
     about.add_credit_section(Some("Original Vexed"), &["James McCombe"]);
