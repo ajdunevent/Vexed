@@ -81,21 +81,13 @@ cargo test
 
 `cargo test` checks that every bundled level's stored solution solves it.
 
+## Feedback and support
+
+Bugs and ideas are welcome in the [issue tracker](https://dev.dunevent.net/aj/Vexed/issues). If you would like to support the work, [donations](https://dunevent.net/donate) are appreciated.
+
 ## AI Disclaimer
 
 This project has relied extensively on AI-assisted development, primarily Anthropic's Claude (various models), under human direction and manual testing.
-
-### Contribution Profile
-
-```
-Phase                    Human █                  ░ AI
-───────────────────────────────────────────────────────
-Requirements & Scope      100% ████████████████████  0%
-Architecture & Design      50% ██████████░░░░░░░░░░ 50%
-Implementation              5% █░░░░░░░░░░░░░░░░░░░ 95%
-Testing                    85% █████████████████░░░ 15%
-Documentation              20% ████░░░░░░░░░░░░░░░░ 80%
-```
 
 ## Credits
 
